@@ -55,3 +55,4 @@ def split_with_extra(total: int, people: int, extra: int, unit: int = 1) -> Shar
     member = (total - extra) // people // unit * unit
     organizer = organizer = total - member * (people - 1)
     return Share(member=member, organizer=organizer, people=people)
+
